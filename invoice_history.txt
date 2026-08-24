@@ -1,0 +1,14 @@
+============================================================
+Date         : 24-Aug-2026 06:46 PM
+Product      : shoes / 18
+Cost Price   : Rs.188.00
+Sell Price   : Rs.199.00
+GST Rate     : 12%
+CGST         : Rs.11.94
+SGST         : Rs.11.94
+Total GST    : Rs.23.88
+Invoice Total: Rs.222.88
+Gross Profit : Rs.11.00
+Gross Margin : 5.53%
+============================================================
+
